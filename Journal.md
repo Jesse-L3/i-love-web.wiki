@@ -31,3 +31,19 @@ Het is de bedoeling dat we opnieuw met SvelteKit in een groepje een nieuwe squad
 
 **figma schets**
 
+Omdat ik nieuw was en nog niet idereen een ontwerp had besloten wij voor vrijdag een figma ontwerp te maken van de squad page. Uiteindelijk was het de bedoeling om de beste uit te kiezen
+
+## 6 september ontwerp bespreken en data ophalen
+
+**ontwerp**
+
+na de workshop hebben wij uitleg gehad over het setup zetten van je project met SvelteKit. Na de workshop hebben we besloten om een aantal ontwerpen te combineren in 1.
+
+**data ophalen**
+
+Ik weet zelf nog niet helemaal hoe het werkt (ophalen van data vanuit directus), maar heb nu wel bepaalde sources met instructie die me wel hebben geholpen hoe het ongeveer werkt
+
+[jelte's SvelteKit blog](https://archive.driezie.studio/post/quick-start-building-a-svelte-kit-project-with-directus)<br>
+[directus in SveleteKit Guide (by directus)](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
+
+ 
