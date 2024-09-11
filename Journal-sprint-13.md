@@ -19,7 +19,7 @@ Svelte is een javascript bibliotheek en SvelteKit is een framework die gemaakt i
 
 1. in mijn project omgeving type ik in de terminal als eerst `npm create svelte@latest [naam]`<br>
 Dit creëert een folder met bepaalde onderdelen van SvelteKit.
-2. om in diefolder te komen type ik `cd [naam]`
+2. om in die folder te komen type ik `cd [naam]`
 3. in die folder doe ik `npm install` om vervolgens alle node packages te downloaden
 4. `npm run dev` type ik als laatst om mijn local serverr te draaien om te testen of hij het doet
 
@@ -47,6 +47,8 @@ Ik weet zelf nog niet helemaal hoe het werkt (ophalen van data vanuit directus),
 [directus in SveleteKit Guide (by directus)](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
 
 ## 11 september [data vanuit directus naar je webpage met SvelteKit]
+
+bij de [eerste instalatie](https://github.com/J3SS3HVA/i-love-web/wiki/Journal-sprint-13#eerste-installatie) heb ik uitgelegd hoe je
 
 
  
