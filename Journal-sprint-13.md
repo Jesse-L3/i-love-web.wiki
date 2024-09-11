@@ -46,4 +46,7 @@ Ik weet zelf nog niet helemaal hoe het werkt (ophalen van data vanuit directus),
 [jelte's SvelteKit blog](https://archive.driezie.studio/post/quick-start-building-a-svelte-kit-project-with-directus)<br>
 [directus in SveleteKit Guide (by directus)](https://docs.directus.io/blog/getting-started-directus-sveltekit.html)
 
+## 11 september [data vanuit directus naar je webpage met SvelteKit]
+
+
  
