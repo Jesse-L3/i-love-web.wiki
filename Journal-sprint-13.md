@@ -15,7 +15,7 @@ Svelte Kit is zelf ook een framework. SvelteKit helpt je goed bij het bouwen van
 
 Svelte is een javascript bibliotheek en SvelteKit is een framework die gemaakt is voor web applicaties gemaakt in Svelte
 
-**eerste installatie**
+### eerste installatie
 
 1. in mijn project omgeving type ik in de terminal als eerst `npm create svelte@latest [naam]`<br>
 Dit creëert een folder met bepaalde onderdelen van SvelteKit.
