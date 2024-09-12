@@ -48,7 +48,48 @@ Ik weet zelf nog niet helemaal hoe het werkt (ophalen van data vanuit directus),
 
 ## 11 september [data vanuit directus naar je webpage met SvelteKit]
 
-bij de [eerste instalatie](https://github.com/J3SS3HVA/i-love-web/wiki/Journal-sprint-13#eerste-installatie) heb ik uitgelegd hoe je
+bij de [eerste instalatie](https://github.com/J3SS3HVA/i-love-web/wiki/Journal-sprint-13#eerste-installatie) heb ik uitgelegd hoe je je eerste SvelteKit project setup zet.<br>
+Hier laat ik zien hoe je op 2 manieren data kan fetchen vanuit directus.
+
+**optie 1**
+
+1. ga naar je SvelteKit folder in je project en doe de command `npm install @directus/sdk` Dit installed bepaalde packages voor directus.
+2. maak een file `.env` file in de root van je project en zet daar de link van je directus omgeving in `PUBLIC_APIURL = https://fdnd.directus.app`.
+3. In de libary folder maak je een `directus.js` file aan waarin je de directus package vanuit de node-modules importeert en de .env file.
+
+voorbeeld code `directus.js`
+```javascript
+import { createDirectus, rest } from '@directus/sdk';
+import { readItems, readItem, updateItem, updateUser, createItem, deleteItem } from '@directus/sdk';
+import { PUBLIC_APIURL } from '$env/static/public';
+
+function getDirectusInstance(fetch) {
+  	const options = fetch ? { globals: { fetch } } : {};
+	const directus = createDirectus(PUBLIC_APIURL, options ).with(rest());
+	return directus;
+}
+
+export default getDirectusInstance;
+```
+4. maak een `+page.js` file voor je pagina en importeer de `directus.js` die vanuit de libary folder vandaan komt. Import ook de Directus package om de items te kunnen lezen. Daarna voor je pas de fetch uit en zet je daarbinnen de data Die je wilt gebruiken op je web page. In de voorbeeld code hieronder zie je dat ik de tribes, squads en personen wil ophalen.
+
+`+page.js` voorbeeld code
+
+```javascript
+/** @type {import('./$types').PageLoad} */
+import getDirectusInstance from '$lib/directus';
+import { readItems } from '@directus/sdk';
+export async function load({ fetch }) {
+	const directus = getDirectusInstance(fetch);
+	return {
+		tribes: await directus.request(readItems('tribe')),
+		squads: await directus.request(readItems('squad', {
+			sort: ['name'],
+		})),
+		people: await directus.request(readItems('person')),
+	};
+}
+```
 
 
  
