@@ -173,3 +173,15 @@ const url = `https://fdnd.directus.app/items/person/?filter={"id":{"_eq":${id}}}
   </main>
 ```
  
+** aantekeningen van vandaag**
+
+Tijdens de workshop hadden we ook kleine trucjes over css gezien en hoe je client side animations kan maken.
+
+```
+progressive:
+
+parent element scroll snap: x mandatory
+
+Child element: scroll-snap-align: center;
+
+```
