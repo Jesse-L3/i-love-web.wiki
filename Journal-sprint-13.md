@@ -119,8 +119,10 @@ export async function load({ fetch }) {
     {/if}
 </section>
 ```
+<hr>
 
 **optie 2**
+
 Deze methode is iets korter en je hebt niet de directus package nodig
 
 1. maak in de libary folder een `fetch-json.js folder`
