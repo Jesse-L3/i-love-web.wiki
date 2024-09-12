@@ -120,5 +120,54 @@ export async function load({ fetch }) {
 </section>
 ```
 
+**optie 2**
+Deze methode is iets korter en je hebt niet de directus package nodig
 
+1. maak in de libary folder een `fetch-json.js folder`
+
+```javascript
+export default async function fetchJson(url, payload = {}) {
+    return await fetch(url, payload)
+      .then((response) => response.json())
+      .catch((error) => error)
+  }
+```
+2. maak een `+page.server.js` file aan in de routes folder een stop de code erin die hieronder staat
+
+Hier import je de `fetch-json.js` file van de libary folder en vervolgens haal je de data op met een variable die de enpoint heeft van de data die je wil ophalen. In dit voorbeeld haal ik alleen de persoon op met id nummer 15. Daarna controleert hij of er wel of geen data aanwezig is en voert hij het volgende uit.
+```javascript
+import fetchJson from "$lib/fetch-json";
+import { error } from '@sveltejs/kit';
+
+export async function load({ params }) {
+const id = 15; 
+const url = `https://fdnd.directus.app/items/person/?filter={"id":{"_eq":${id}}}`;
+
+
+  const response = await fetchJson(url);
+
+  // If the persons array is empty, throw a 404 error
+  if (!response.data || response.data.length === 0) {
+    throw error(404, `Person with ID ${params.id} not found`);
+  }
+
+  return {
+    persons: response.data,
+  };
+}
+```
+3. als laatst stop je de dingen erin die je van de opgehaalde data hebt opgehaald. De code hieronder zie je tot nu toe dat ik alleen de naam en id nummer gebruik
+
+```javascript
+<script>
+    export let data
+  </script>
+  
+  <main>
+    {#if data && data.persons && data.persons.length > 0}
+      <h1>{data.persons[0].name}</h1>
+      <h2>{data.persons[0].id}</h2>
+    {/if}
+  </main>
+```
  
