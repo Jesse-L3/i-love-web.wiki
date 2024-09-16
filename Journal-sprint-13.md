@@ -216,4 +216,36 @@ example video werd er getoont met hoe een blind persoon door het web heen gaat. 
 
 ```
 
+**Componenten opdracht**
+
+Na het weghalen van de backgrounds van elke mugshots ben ik begonnen met het maken van de footer component. Componenten in SvelteKit zijn Ongeveer hetzelfde als partials in node.js.
+
+**instructie voor components**
+
+1. maak een component file in de libary folder en import de file in je squadpage.
+
+Zo import je een component in je squadpage
+
+```javascript
+import Card from '$lib/card.svelte'; // Voorbeeld footer import
+```
+2. in je squad page moet je ook aangeven op welke positie je je component wilt zetten. 
+
+de `<Footer/>` is eigelijk de SvelteKit versie van de include code (include is van node.js)
+```html
+<section class="list">
+    {#if data.people}
+        {#each data.people as person}
+        <Card {person}/>
+        {/each}
+    {:else}
+        <!-- This will show if no people are available -->
+        <p>No data available</p>
+    {/if}
+</section>
+
+<Footer/> 
+```
+
+3. nu je dat hebt gedaan kan je werken in je component
 ## 16 september Prioriteit & Epic en (user)stories. 
