@@ -187,3 +187,7 @@ Child element: scroll-snap-align: center;
 ```
 Buiten dat heeft justus laten zien hoe je gebruik kan maken van de Svelte animation libary. Hier is een link met verschillende effecten die Svelte heeft [svelete transitions](https://svelte.dev/docs/svelte-transition).<br>
 Je kan altijd met een klein stukje code altijd nog de animation zelf aanpassen.
+
+## 13 september eerste We love Web & Taak verdeling in project board
+
+## 16 september Prioriteit & Epic en (user)stories. 
