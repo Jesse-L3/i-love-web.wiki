@@ -190,4 +190,30 @@ Je kan altijd met een klein stukje code altijd nog de animation zelf aanpassen.
 
 ## 13 september eerste We love Web & Taak verdeling in project board
 
+**We love web  van Vasilis van Gemert**
+
+In deze we love web praat Vasillis over wat hij vind van het web. In deze presentatie heft hij verteld hoe leuk hij het web vind en wat je er allemaal in kan maken. Ook heeft hij een paar van zijn eigen projecten laten zien waarbij hij klokken heeft gemaakt met de meest unieke styling en animaties.
+
+**aantekeningen**
+
+```
+_**Achtergrond:**_ maakte in de jaren 90 dingen van hout. 
+Nu maakt hij dingen op het web en discorverd nieuwe ode technieken
+
+Fav website:
+[Love Nonsense] heeft het gemaakt om onzinnige dingen te verzinnen. 
+Kenmerken: Hij gebruikt verschillende mini monsters. Het is een font Die per letter bestaat uit verschillende monsters en voeren verschillende acties uit als je op andere letters klikt.
+
+Andere hobbie buiten het web klokken maken: 
+zelf een page gemaakt die een grote klok heeft, ook verteld hij over hoe precies wij Nederlanders zijn als het gaat om tijd.
+Verschillende klokken: verschillende klokken met unieke stijlen en een beeld van een klok hoe hij eruit zal zien als een dag 10 uur heeft. Buiten dat laat hij zien wat de limits zijn van het web en dat wij als front-enders er gebruik van moeten maken in de praktijk.
+
+Vertellen over toegankelijkheid:
+het nieuwe gebouw is een goed voorbeeld van toegankelijkheid. Iedereen kan overal komen. Of je nou blind bent, rolstoel of iets anders. Voorbeeld van de rolstoel is dat er een bel is die een deur opent alleen voor hun waar ze makkelijk doorheen kunnen. Vervolgens een lift die hem naar boven brengt. Dit is een voorbeeld om als ontwerper dat je ook op het web rekening houd met andere mensen.
+
+Screen reader op website:
+example video werd er getoont met hoe een blind persoon door het web heen gaat. Wat het grote verschil is is dat voor een blind persoon veel meer tijd kost om naar de pagina te gaan die hij zoekt.
+
+```
+
 ## 16 september Prioriteit & Epic en (user)stories. 
