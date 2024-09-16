@@ -248,4 +248,43 @@ de `<Footer/>` is eigelijk de SvelteKit versie van de include code (include is v
 ```
 
 3. nu je dat hebt gedaan kan je werken in je component
+
 ## 16 september Prioriteit & Epic en (user)stories. 
+
+
+**We hebben vandaag geleerd over Epic's en (user)stories**
+
+Hier heb ik wat aantekeningen die een voorbeeld laat zien van die 3
+
+```
+If you wanna change your life you should change your priorities
+
+Voorbeeld van epics en stories
+
+Een nieuwe e- commerece website lanceren
+•	Een winkelmandje toevoegen
+•	Betalingsmogelijkheden toevoegen\
+•	Een klantenserviceportal toevoegen
+
+Een bestaande website verbeteren voor..
+•Website sneller maken 
+
+•De website gebruiksvriendelijker maken
+
+•De website toegankelijker maken
+
+
+Voorbeelden van user stories
+•Als bezoeker, wil ik producten in mijn winkelmandje kunnen doen om overzicht te houden wat ik aanschaf.
+
+•Als bezoeker, wil ik producten kunnen verwijderen uit mijn winkelmandje als ik iets gevonden heb wat beter past bij wat ik nodig heb
+
+•Als bezoeker, wil ik overzicht houden op het uit te geven bedrag zodat ik het gevoel heb 
+
+
+```
+
+Ook hebben we geleerd over `Planning poker`. Met planning poker kan je tasks & issues een moeilijkheidsgraad geven. hoe hoger het getal, hoe moeilijker het is.
+
+
+
