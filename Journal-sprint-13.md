@@ -1,4 +1,4 @@
-# Mijn journal van het hele 2 de jaar
+# Mijn journal van sprint 13
 
 Hier houd ik dagelijks/ regelmatig bij wat ik per dag heb gedaan. 
 
