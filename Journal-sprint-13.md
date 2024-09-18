@@ -286,5 +286,25 @@ Voorbeelden van user stories
 
 Ook hebben we geleerd over `Planning poker`. Met planning poker kan je tasks & issues een moeilijkheidsgraad geven. hoe hoger het getal, hoe moeilijker het is.
 
+## 18 september wrap up sprint 13
 
+Het einde van deze sprint is aangekomen en nu is het ons de taak om de puntjes op de i te zetten.
+
+Hier zijn de aantekeningnen die justus samen met de klas heeft gemaakt waarin alle benodigheden in zitten voor het klaar zetten van je project aan een gebruiker of opdrachtgever
+
+```
+Hoe lever je een project op?
+Refactored Code: gestructureerde code (conventies), semantiek, geen commented code, geen console.log(), goede tabs.
+ 
+Readme.md: Kenmerken, live link, screenshot(s?), Instructies (uitleg over het gebruik), Installatiehandleiding, CMS Uitleg, Huisstijl (of waar die te vinden is), bijdragen? (hints voor volgene dev-teams), gebruikte bronnen, badges met gebruikte technologie,
+ 
+Live zetten: Github pages, Vercel, Netlify, onrender
+ 
+Bedrijven die mij aanspreken 
+Voorhoede
+Acces dash (Future Ready)
+Delloitte
+redpers
+
+```
 
