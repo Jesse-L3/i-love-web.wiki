@@ -32,4 +32,19 @@ Iedereen ging ze eigen kant op daarmee en hebben we besproken dat we op vrijdag 
 
 ## 27 september Data model en 1e gesprek bij future ready
 
+Vandaag hebben wij geleerd over hoe we data kunnen aanmaken binnen het project. Aan de hand van de opdrachts omschrijving die je van de opdrachtgever hebt meegekregen en eventueel schetsen kun je samen met je team een data model aanmaken.
+
+Een Data-model is een beschrijving hoe data(gegevens) gestrucureerd, opgeslagen en beheerd kan worden
+
+**een data model maken voor de opdracht gever**
+
+Uiteindelijk is het  de bedoeling dat wij zelf voor onze opdracht gever een data-model te maken. [Spoiler] vandaag waren we ook bij de opdrachgever geweest en hij vond wat wij gemaakt prima.
+
+Hier is wat wij uiteindelijk hebben gemaakt: [data-model](https://github.com/users/SamaraFellaDina/projects/15?pane=issue&itemId=81050867)
+
+**breakdown schets**
+
+In het kort hebben wij al onze breakdown schetsen gecombineerd tot 1 hier is het eind resultaat [Breakdown schets](https://www.figma.com/design/NVzhkcNWPcgC7VQ7D0RfYS/TeamCanvas?node-id=31-2&node-type=canvas&t=WqfVsk7G6AVWkYOM-0)
+
+**gesprek bij accesdash**
 
