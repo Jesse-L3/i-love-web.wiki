@@ -21,8 +21,15 @@ Omdat we al een klein beetje weten van de opdracht hebben we alvast het volgende
 * [accesdash schets](https://www.figma.com/design/7MRqNISwfDsh8aolpEaTjl/FDND-opdracht-AccessDash-Scan-Results?t=n7I706KTz8tAZx6W-0)
 
 
-## 25 oktober workshop over dynamisch en statische conten & begin breakdown schets
+## 25 september workshop over dynamisch en statische content & begin breakdown schets
 
-## 27 oktober Data model en 1e gesprek bij future ready
+We leerden vandaag over het structureren en organiseren van informatie op de frontend invloed heeft op de Content modelling van je (headless) CMS 
+
+1 van de dingen die we deden als oefening was dat we een website op het scherm kregen te zien en daar van een wireflow schets van te maken. Daarna is het de bedoeling om aantewijzen wat dynamisch en wat statische content is (dynamischs = uit een database of cms). Dit helpt ons om ook in schetsen die we krijgen of moeten maken van een opdrachtgever beter kunnen zien wat moet worden opghaald uit een database/csm en wat gewoon statisch in de code kan word verwerkt.
+
+Na die opdracht ben ik met mijn groepje een start gaan maken aan een breakdown schets. We hebben zelf nog geen gesprek gehad met de opdrachtgever, maar wel alvast een schets van wat wij moeten maken. 
+Iedereen ging ze eigen kant op daarmee en hebben we besproken dat we op vrijdag allemaal een breakdown schets hebben zodat we kunnen bespreken welke het best is en of we dingen van elkaar kunnen combineren
+
+## 27 september Data model en 1e gesprek bij future ready
 
 
