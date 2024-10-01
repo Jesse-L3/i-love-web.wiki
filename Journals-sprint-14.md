@@ -103,3 +103,9 @@ van de global.css heeft ze ook een pull request van gemaakt: [pull request #44](
 mijn reply op [pull request #44](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/pull/44#pullrequestreview-2340049345) 
 
 Kaan was bezig met het maken van een toegankelijkheid grafiek in het component `AccessibillityGraph.svelte` 
+
+**belangrijke link!!**
+
+Sammy heeft nog een instructie geschreven met hoe ze data in het component heeft gemaakt die vind je hier:
+
+[issue #37](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/issues/37)
