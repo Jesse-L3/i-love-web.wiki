@@ -48,3 +48,58 @@ In het kort hebben wij al onze breakdown schetsen gecombineerd tot 1 hier is het
 
 **gesprek bij accesdash**
 
+## 30 september 
+
+De workshop van vandaag ging over principes in een framwork zoals svelte we hebben veel uitleg gehad over hoe het svelte kit project eruit ziet, wat je allemaal kan doen, waar en hoe.
+
+hier zijn de aantekeningen van vandaag
+
+```
+
+```
+**verder aan de opdracht**
+naast dat ben ik met mijn groep verder gegaan voor accesdash.
+
+We hebben alvast een skeletet aangemaakt in de page.svelte, de componenten goed gelinked en een klein begin gemaakt aan de global.css
+
+_component issues_
+
+[issue #29](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/issues/29)<br>
+[issue #26](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/issues/26)
+
+_skelet issue_
+
+[issue #24](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/issues/24)<br>
+[issue #27](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/issues/27)
+
+## 1 oktober werken aan de grid layout
+
+De ochtend hebben we gestart met een teams gesprek. Sammy heeft zelf 3 issues vermeld die wij vandaag kunnen doen. 
+
+we hebben er een issue van gemaakt in de vorm van een checklist met daarin alle issues die we het liefst voor morgen af hebben
+
+[issue  #39](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/issues/39)
+
+**wat heb ik gedaan** 
+
+Ik ben bezig geweest met het skelet uitbreiden van de pagina. Het is uiteindelijk de bedoeling dat ik naast het maken van het skelet ook de layout namaak volgens het ontwerp 
+
+_Het ontwerp_<br>
+<img src="https://github.com/user-attachments/assets/5a980895-40dd-4792-aaf7-3cb0aae6cfbf" width="300px">
+
+**resultaat**
+
+Dit is een link naar mijn pull request. hierin heb ik beschreven wat ik allemaal ervoor heb gedaan en een screenshot van het resultaat
+
+[pull request #42](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/pull/42)
+
+De pull request is succesvol gemerged.
+
+**wat hebben de rest gedaan**
+
+Sammy was bezig met de global.css uit te breiden zodat de `+page.svelte` er beter uit ziet + ze heeft het voor elkaar gekregen om data op te halen en het in een component te stoppen.
+van de global.css heeft ze ook een pull request van gemaakt: [pull request #44](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/pull/44) 
+
+mijn reply op [pull request #44](https://github.com/SamaraFellaDina/lose-your-head-the-client-case/pull/44#pullrequestreview-2340049345) 
+
+Kaan was bezig met het maken van een toegankelijkheid grafiek in het component `AccessibillityGraph.svelte` 
