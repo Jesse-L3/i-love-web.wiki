@@ -50,5 +50,9 @@ voorbeeld: `background: hsl(50 80% 40%);`. het eerste getal bepaald de tint, de 
 
 [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl) laat goeie voorbeelden zien. niet alleen de mogelijkheden met kleur maar ook de wwaardes die je binnen de () kan gebruiken zoals deg (degree) turn en meer.
 
+Heb zelf bij de view transition coding spike wat kleuren te veranderen met het gebruik van hsl. die vind je hier
+
 [code](https://github.com/SamaraFellaDina/future-ready-design/blob/db3b1a399ffbe1744ab1df022d225f8cfc6a2b8a/static/styles/global.css#L8-L128)
+
+<hr>
  
