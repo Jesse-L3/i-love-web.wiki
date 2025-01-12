@@ -22,3 +22,18 @@ Bronnen die mij hebben geholpen om dit mogelijk te maken:
 [svelte.dev: reactive-statements](https://svelte.dev/docs/svelte/legacy-reactive-assignments)
 
 Bij het schrijven over reactive statements vond ik toevallig dit  [stack overflow ](https://stackoverflow.com/questions/79307556/sveltekit-client-array-available-sporadically-in-reactive-function). Hier merkte ik dat je ook gewoon maar 1 `$:` kan gebruiken en dan alles wat reactive is binnen de curly braces kan doen.
+
+### Scss werkend krijgen
+
+Voor de 3 week van sprint 17 wilde ik een achtergrond hebben met vallende sneeuw. Ik vond toen een [codepen](https://codepen.io/alphardex/pen/dyPorwJ) die dat had en werkte op vallende sneeuw
+
+Probleem was dat ik scss werkend moet krijgen in mijn svelte project
+
+Hier vond ik een stack overflow dit ik gebruikte over hoe ik dat voor elkaar kan krijgen.
+bron: [stack overflow](https://stackoverflow.com/questions/75056422/how-to-use-vitepreprocess-with-global-scss-mixins-in-sveltekit)
+
+Hier is uitleg hoe heb ik het verwerkt heb in mijn project + uitleg over de scss code
+
+[instalatie](https://github.com/SamaraFellaDina/future-ready-design/issues/97#issue-2745265554)<br>
+[scss code uitleg](https://github.com/SamaraFellaDina/future-ready-design/issues/97#issuecomment-2573779191)
+ 
